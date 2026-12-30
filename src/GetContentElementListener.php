@@ -12,7 +12,7 @@ declare(strict_types=1);
 
 namespace InspiredMinds\ContaoGLightbox;
 
-use Contao\ContentElement;
+
 use Contao\ContentModel;
 use Contao\StringUtil;
 
@@ -27,7 +27,7 @@ use Contao\StringUtil;
  */
 final class GetContentElementListener
 {
-    public function onGetContentElement(ContentModel $model, string $buffer, ContentElement $element): string
+    public function onGetContentElement(ContentModel $model, string $buffer, object $element): string
     {
         if ('gallery' !== $model->type) {
             return $buffer;
